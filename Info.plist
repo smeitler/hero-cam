@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key><string>Hero Cam</string>
+	<key>CFBundleDisplayName</key><string>Hero Cam</string>
+	<key>CFBundleIdentifier</key><string>com.ceohero.studiorecorder</string>
+	<key>CFBundleExecutable</key><string>StudioRecorder</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>1.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>LSMinimumSystemVersion</key><string>14.0</string>
+	<key>LSUIElement</key><true/>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSCameraUsageDescription</key><string>Hero Cam records the cameras you pick.</string>
+	<key>NSMicrophoneUsageDescription</key><string>Hero Cam records your microphone.</string>
+	<key>NSLocalNetworkUsageDescription</key><string>Hero Cam switches your Kasa lights on and off.</string>
+</dict>
+</plist>
